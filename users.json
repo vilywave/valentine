@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d24523a4-108f-4fc5-9e18-2d9141d33f76",
+    "username": "vilywaveadm@gmail.com",
+    "password": "scrypt:32768:8:1$G6IvYzTWaMYYQ7Up$571fdbf2ce35f3c476f36e2ceb66a2bb056dc84714c9d39d635a4b039a22a26dfd76f7d5740ae5fd85eddf0e369e27cf2d540777786242466a34b54e8f4140a8",
+    "role": "admin",
+    "created_at": "2026-05-24 17:54:28"
+  },
+  {
+    "id": "c1de2bcb-4725-4fa2-8ee7-dce0bc8288cc",
+    "username": "jenya",
+    "password": "scrypt:32768:8:1$Ibztn6pLQvuuTSjc$bea4e57fe7075c00c246d2ed105c31c9415cc9c5f2d37684f3470b3e5dc68951d29981e873add25dec59cd2e9420d45930c476d098912b194c7132947f59b805",
+    "role": "user",
+    "created_at": "2026-05-24 17:59:31"
+  }
+]
